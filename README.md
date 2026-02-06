@@ -26,7 +26,7 @@ Designed especially for beginners learning backend development.
 
 ## ▶ Tutorial Video
 Watch the step by step tutorial here:
-(Add your YouTube link)
+(https://youtu.be/hY95FvFc1c0?si=MdQNW5djOAz_8v2-)
 
 ## 📌 How to Run Project
 1. Create MySQL database named `youtube`
